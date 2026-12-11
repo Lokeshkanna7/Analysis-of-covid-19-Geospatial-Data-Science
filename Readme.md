@@ -1,17 +1,34 @@
-## Analysis of COVID-19 Geospatially using Python
+# COVID-19 — Geospatial Data Science
 
-COVID-19 is a pandemic which slowed all the daily process that happens in the world except its spread rate. The pandemic is considered to be the biggest disaster of the century and eventually will go into history for questioning the development and inventions made in the health sector. Where it took many months to invent the vaccine which enhance the immune system in the fight against COVID-19. So the analysis of the widespread disease throughout the world is an important thing to do with its spatial representation.
+**Python · Exploratory analytics · Geographic visualization**
 
-# Scope and the objective of the study
-    
-To analyze the spread of COVID-19 and visualize it graphically.
-    1. To estimate the infection rate and the effects from the period of pre-COVID to post-COVID.
-    2. To visualize the spread graphically and geospatially.
+An exploratory project examining the geographic and temporal distribution of reported COVID-19 infections. Its existing documentation identifies country/region, geographic coordinates and observation dates as core inputs.
 
-# Data used
+## Documented analytical workflow
 
-COVID-19 spread datasets are downloaded from the Kaggle.
-The dataset is segregated into rows and columns. Where the datasets are divided by the basis of country/region, latitude, longitude, infection rate, dates, etc...
+```mermaid
+flowchart TD
+ A[COVID-19 datasets] --> B[Country region and date records]
+ B --> C[Exploratory analysis notebook]
+ C --> D[Country comparisons]
+ C --> E[Geographic visualization]
+ D --> F[Descriptive interpretation]
+ E --> F
+```
 
-# Result
-The COVID-19 infection rates for countries like India, France, the United Kingdom, and Canada are shown in the plot.
+## Repository contents
+
+- [Analysis notebook](code/analysis%20of%20covid19%20.ipynb)
+- [Datasets](datasets)
+
+The original documentation reports visual comparisons for India, France, the United Kingdom and Canada.
+
+## Reproduction
+
+Open the notebook in Jupyter, review its imports and data paths, and use the supplied datasets where licensing permits. Exact package versions and source provenance must be checked before rerunning.
+
+## Limitations
+
+Reported infections are affected by testing coverage, reporting practices and population differences. Descriptive geographic patterns do not establish causal or epidemiological conclusions. The diagram summarizes the documented study workflow; notebook execution and exact transformations were not independently verified.
+
+Author: [Lokesh Kanna Rajaram](https://github.com/Lokeshkanna7)
